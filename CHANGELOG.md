@@ -5,3 +5,4 @@
 - Added supported Python versions: 3.13, 3.14
 - Makefile cleanup: release_info.json lines removed
 - Updated scipy package
+- Updated tags
