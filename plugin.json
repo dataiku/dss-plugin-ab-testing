@@ -1,16 +1,17 @@
 {
-    "id": "ab-test-calculator",
-    "version": "1.0.2",
-    "meta": {
-        "label": "AB test calculator",
-        "description": "Design and analyse an AB test experiment",
-        "author": "Dataiku (Marine SOBAS and Du PHAN)",
-        "icon": "icon-beaker",
-        "tags": [
-            "Marketing"
-        ],
-        "url": "https://www.dataiku.com/dss/plugins/info/ab-test-calculator.html",
-        "supportLevel": "NOT_SUPPORTED",
-        "licenseInfo": "Apache Software License"
-    }
+  "id": "ab-test-calculator",
+  "version": "1.1.0",
+  "meta": {
+    "label": "AB test calculator",
+    "description": "Design and analyse an AB test experiment",
+    "author": "Dataiku (Marine SOBAS and Du PHAN)",
+    "icon": "icon-beaker",
+    "tags": [
+      "Analytics",
+      "Digital Marketing"
+    ],
+    "url": "https://www.dataiku.com/dss/plugins/info/ab-test-calculator.html",
+    "supportLevel": "NOT_SUPPORTED",
+    "licenseInfo": "Apache Software License"
+  }
 }
